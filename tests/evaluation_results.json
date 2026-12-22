@@ -1,0 +1,971 @@
+{
+  "summary": {
+    "timestamp": "2026-12-22T14:08:57",
+    "total_images": 56,
+    "completed": 56,
+    "correct_classifications": 55,
+    "overall_accuracy": 0.9821,
+    "true_positives_genuine_waste": 19,
+    "false_positives": 1,
+    "false_negatives": 0,
+    "precision": 0.95,
+    "recall": 1.0,
+    "api_errors_and_timeouts": 0,
+    "avg_processing_time_sec": 5.646,
+    "total_processing_time_sec": 316.161
+  },
+  "records": [
+    {
+      "file": "tests\\sample_images\\genuine\\Gemini_Generated_Image_11dc97ce3bde95f0 (1).png",
+      "expected": "GENUINE_WASTE",
+      "predicted": "GENUINE_WASTE",
+      "is_correct": true,
+      "processing_time_sec": 5.009,
+      "result": {
+        "classification": "GENUINE_WASTE",
+        "confidence": 0.99,
+        "waste_type": "GARBAGE_PILE",
+        "visual_evidence": "A dumped pile of garbage containing multiple tied plastic bags filled with waste, loose food scraps, vegetable peels, discarded packaging, and empty bottles on the ground next to a building wall.",
+        "quality_status": "CLEAR",
+        "reason": "Clear visual evidence of a dumped heap of household waste and garbage on the street.",
+        "decision": "APPROVED_FOR_BACKEND_VERIFICATION"
+      },
+      "error": null
+    },
+    {
+      "file": "tests\\sample_images\\genuine\\Gemini_Generated_Image_11dc97ce3bde95f0 (2).png",
+      "expected": "GENUINE_WASTE",
+      "predicted": "GENUINE_WASTE",
+      "is_correct": true,
+      "processing_time_sec": 2.239,
+      "result": {
+        "classification": "GENUINE_WASTE",
+        "confidence": 0.98,
+        "waste_type": "CONSTRUCTION_WASTE",
+        "visual_evidence": "A pile of discarded red bricks, broken concrete chunks, rubble, and empty sacks dumped along the roadside next to a wall.",
+        "quality_status": "CLEAR",
+        "reason": "The image clearly shows discarded construction materials and debris dumped improperly on the street.",
+        "decision": "APPROVED_FOR_BACKEND_VERIFICATION"
+      },
+      "error": null
+    },
+    {
+      "file": "tests\\sample_images\\genuine\\Gemini_Generated_Image_11dc97ce3bde95f0 (3).png",
+      "expected": "GENUINE_WASTE",
+      "predicted": "GENUINE_WASTE",
+      "is_correct": true,
+      "processing_time_sec": 4.753,
+      "result": {
+        "classification": "GENUINE_WASTE",
+        "confidence": 0.99,
+        "waste_type": "GARBAGE_PILE",
+        "visual_evidence": "A large accumulated pile of mixed garbage including plastic bags, cardboard boxes, packaging waste, plastic bottles, and organic waste dumped along a roadside wall.",
+        "quality_status": "CLEAR",
+        "reason": "The image clearly shows a large dumped heap of mixed municipal waste accumulated on the street side.",
+        "decision": "APPROVED_FOR_BACKEND_VERIFICATION"
+      },
+      "error": null
+    },
+    {
+      "file": "tests\\sample_images\\genuine\\Gemini_Generated_Image_11dc97ce3bde95f0 (4).png",
+      "expected": "GENUINE_WASTE",
+      "predicted": "GENUINE_WASTE",
+      "is_correct": true,
+      "processing_time_sec": 6.207,
+      "result": {
+        "classification": "GENUINE_WASTE",
+        "confidence": 0.99,
+        "waste_type": "OVERFLOWING_DUSTBIN",
+        "visual_evidence": "Two large municipal dustbins, labeled 'DRY WASTE' and 'WET WASTE', are filled to the brim with garbage and overflowing with plastic bottles, disposable cups, packaging materials, and plastic bags. Additional litter is scattered on the ground around the bins.",
+        "quality_status": "CLEAR",
+        "reason": "The image clearly shows two large dustbins overflowing with various types of discarded waste, accompanied by litter on the sidewalk.",
+        "decision": "APPROVED_FOR_BACKEND_VERIFICATION"
+      },
+      "error": null
+    },
+    {
+      "file": "tests\\sample_images\\genuine\\Gemini_Generated_Image_11dc97ce3bde95f0 (5).png",
+      "expected": "GENUINE_WASTE",
+      "predicted": "GENUINE_WASTE",
+      "is_correct": true,
+      "processing_time_sec": 2.631,
+      "result": {
+        "classification": "GENUINE_WASTE",
+        "confidence": 0.98,
+        "waste_type": "OVERFLOWING_DUSTBIN",
+        "visual_evidence": "A large green metal dumpster on a city street is piled high with garbage, plastic bags, cardboard boxes, and organic waste, with additional spilled trash and scattered bags surrounding the base of the bin.",
+        "quality_status": "CLEAR",
+        "reason": "The image clearly shows a large municipal waste container that is overflowing significantly, with additional garbage scattered on the ground around it.",
+        "decision": "APPROVED_FOR_BACKEND_VERIFICATION"
+      },
+      "error": null
+    },
+    {
+      "file": "tests\\sample_images\\genuine\\Gemini_Generated_Image_11dc97ce3bde95f0 (6).png",
+      "expected": "GENUINE_WASTE",
+      "predicted": "GENUINE_WASTE",
+      "is_correct": true,
+      "processing_time_sec": 2.977,
+      "result": {
+        "classification": "GENUINE_WASTE",
+        "confidence": 0.98,
+        "waste_type": "OTHER_WASTE",
+        "visual_evidence": "Discarded vehicle tires, broken plastic buckets (blue, red, yellow), broken computer monitors and television sets, electronic components, and tangled bundles of wires dumped against a weathered concrete wall.",
+        "quality_status": "CLEAR",
+        "reason": "The image clearly shows a heap of dumped e-waste, old tires, and broken plastic items on a roadside, qualifying as discarded waste.",
+        "decision": "APPROVED_FOR_BACKEND_VERIFICATION"
+      },
+      "error": null
+    },
+    {
+      "file": "tests\\sample_images\\genuine\\Gemini_Generated_Image_11dc97ce3bde95f0.png",
+      "expected": "GENUINE_WASTE",
+      "predicted": "GENUINE_WASTE",
+      "is_correct": true,
+      "processing_time_sec": 2.292,
+      "result": {
+        "classification": "GENUINE_WASTE",
+        "confidence": 0.98,
+        "waste_type": "WET_WASTE",
+        "visual_evidence": "A heap of discarded organic waste including rotten tomatoes, banana peels, leafy greens, potato peels, and vegetable scraps dumped on the asphalt street next to the curb.",
+        "quality_status": "CLEAR",
+        "reason": "The image clearly shows discarded organic food waste dumped improperly on a public street, which qualifies as genuine wet waste.",
+        "decision": "APPROVED_FOR_BACKEND_VERIFICATION"
+      },
+      "error": null
+    },
+    {
+      "file": "tests\\sample_images\\genuine\\Gemini_Generated_Image_69f97df99db1c9f4 (1).png",
+      "expected": "GENUINE_WASTE",
+      "predicted": "GENUINE_WASTE",
+      "is_correct": true,
+      "processing_time_sec": 4.139,
+      "result": {
+        "classification": "GENUINE_WASTE",
+        "confidence": 0.98,
+        "waste_type": "DRY_WASTE",
+        "visual_evidence": "A pile of discarded cardboard boxes, styrofoam packaging pieces, and plastic bottles lying on the sidewalk near a street corner.",
+        "quality_status": "CLEAR",
+        "reason": "The image clearly shows discarded dry waste items dumped on a public walkway, meeting the criteria for genuine waste verification.",
+        "decision": "APPROVED_FOR_BACKEND_VERIFICATION"
+      },
+      "error": null
+    },
+    {
+      "file": "tests\\sample_images\\genuine\\Gemini_Generated_Image_69f97df99db1c9f4 (2).png",
+      "expected": "GENUINE_WASTE",
+      "predicted": "GENUINE_WASTE",
+      "is_correct": true,
+      "processing_time_sec": 3.899,
+      "result": {
+        "classification": "GENUINE_WASTE",
+        "confidence": 0.98,
+        "waste_type": "MIXED_WASTE",
+        "visual_evidence": "A dumped pile of mixed waste on a paved street containing discarded food scraps like rice and vegetable peels, plastic bags, milk packets, and garbage bags.",
+        "quality_status": "CLEAR",
+        "reason": "The image clearly shows household and food waste dumped on the street, combining wet and plastic waste.",
+        "decision": "APPROVED_FOR_BACKEND_VERIFICATION"
+      },
+      "error": null
+    },
+    {
+      "file": "tests\\sample_images\\genuine\\Gemini_Generated_Image_69f97df99db1c9f4 (3).png",
+      "expected": "GENUINE_WASTE",
+      "predicted": "GENUINE_WASTE",
+      "is_correct": true,
+      "processing_time_sec": 3.01,
+      "result": {
+        "classification": "GENUINE_WASTE",
+        "confidence": 0.98,
+        "waste_type": "PLASTIC_WASTE",
+        "visual_evidence": "Numerous discarded plastic bottles, chip packets, wrappers, and plastic bags scattered across the ground and roadside near a bus stop curb.",
+        "quality_status": "CLEAR",
+        "reason": "The image clearly shows a significant amount of litter and plastic waste discarded on the public ground and roadside.",
+        "decision": "APPROVED_FOR_BACKEND_VERIFICATION"
+      },
+      "error": null
+    },
+    {
+      "file": "tests\\sample_images\\genuine\\Gemini_Generated_Image_69f97df99db1c9f4 (4).png",
+      "expected": "GENUINE_WASTE",
+      "predicted": "GENUINE_WASTE",
+      "is_correct": true,
+      "processing_time_sec": 16.158,
+      "result": {
+        "classification": "GENUINE_WASTE",
+        "confidence": 0.98,
+        "waste_type": "CONSTRUCTION_WASTE",
+        "visual_evidence": "A large pile of discarded construction debris including broken red bricks, concrete chunks, and shattered tiles dumped on an open grassy lot.",
+        "quality_status": "CLEAR",
+        "reason": "The image clearly shows dumped construction waste consisting of rubble, bricks, and tiles on open land.",
+        "decision": "APPROVED_FOR_BACKEND_VERIFICATION"
+      },
+      "error": null
+    },
+    {
+      "file": "tests\\sample_images\\genuine\\Gemini_Generated_Image_69f97df99db1c9f4 (5).png",
+      "expected": "GENUINE_WASTE",
+      "predicted": "GENUINE_WASTE",
+      "is_correct": true,
+      "processing_time_sec": 2.546,
+      "result": {
+        "classification": "GENUINE_WASTE",
+        "confidence": 0.98,
+        "waste_type": "OTHER_WASTE",
+        "visual_evidence": "A discarded old CRT television casing, an old computer keyboard, exposed electronic circuit boards, copper wiring, and an electric motor rotor dumped on the ground next to a weathered brick wall.",
+        "quality_status": "CLEAR",
+        "reason": "The image clearly shows a pile of discarded electronic waste (e-waste), which falls under the OTHER_WASTE category.",
+        "decision": "APPROVED_FOR_BACKEND_VERIFICATION"
+      },
+      "error": null
+    },
+    {
+      "file": "tests\\sample_images\\genuine\\Gemini_Generated_Image_69f97df99db1c9f4 (6).png",
+      "expected": "GENUINE_WASTE",
+      "predicted": "GENUINE_WASTE",
+      "is_correct": true,
+      "processing_time_sec": 2.651,
+      "result": {
+        "classification": "GENUINE_WASTE",
+        "confidence": 0.95,
+        "waste_type": "WET_WASTE",
+        "visual_evidence": "A large pile of organic garden waste including dry leaves, cut branches, palm fronds, and grass clippings gathered on a grassy area next to a paved walkway in a park.",
+        "quality_status": "CLEAR",
+        "reason": "The image clearly shows discarded organic garden waste piled up on municipal grounds, which qualifies as wet/biodegradable waste requiring cleanup.",
+        "decision": "APPROVED_FOR_BACKEND_VERIFICATION"
+      },
+      "error": null
+    },
+    {
+      "file": "tests\\sample_images\\genuine\\Gemini_Generated_Image_69f97df99db1c9f4 (7).png",
+      "expected": "GENUINE_WASTE",
+      "predicted": "GENUINE_WASTE",
+      "is_correct": true,
+      "processing_time_sec": 14.283,
+      "result": {
+        "classification": "GENUINE_WASTE",
+        "confidence": 0.99,
+        "waste_type": "MIXED_WASTE",
+        "visual_evidence": "A long roadside dirt shoulder heavily littered with dumped garbage bags, plastic wrappers, cardboard boxes, discarded clothing, and plastic bottles.",
+        "quality_status": "CLEAR",
+        "reason": "The image clearly shows a large accumulation of mixed discarded waste and garbage bags dumped alongside a public road.",
+        "decision": "APPROVED_FOR_BACKEND_VERIFICATION"
+      },
+      "error": null
+    },
+    {
+      "file": "tests\\sample_images\\genuine\\Gemini_Generated_Image_69f97df99db1c9f4 (8).png",
+      "expected": "GENUINE_WASTE",
+      "predicted": "GENUINE_WASTE",
+      "is_correct": true,
+      "processing_time_sec": 47.083,
+      "result": {
+        "classification": "GENUINE_WASTE",
+        "confidence": 0.99,
+        "waste_type": "OVERFLOWING_DUSTBIN",
+        "visual_evidence": "A large yellow and green municipal garbage container is filled to the brim and overflowing with various types of trash, plastic bags, and organic waste, with additional mixed waste scattered on the ground around the container.",
+        "quality_status": "CLEAR",
+        "reason": "The image clearly shows a municipal garbage collection container that is overflowing with waste, accompanied by scattered litter on the ground.",
+        "decision": "APPROVED_FOR_BACKEND_VERIFICATION"
+      },
+      "error": null
+    },
+    {
+      "file": "tests\\sample_images\\genuine\\Gemini_Generated_Image_69f97df99db1c9f4 (9).png",
+      "expected": "GENUINE_WASTE",
+      "predicted": "GENUINE_WASTE",
+      "is_correct": true,
+      "processing_time_sec": 2.794,
+      "result": {
+        "classification": "GENUINE_WASTE",
+        "confidence": 0.98,
+        "waste_type": "MIXED_WASTE",
+        "visual_evidence": "An open roadside drainage ditch filled with stagnant water, accumulated sludge, and various discarded waste items including plastic bottles, plastic bags, disposable plates, cardboard, and wrappers.",
+        "quality_status": "CLEAR",
+        "reason": "The image clearly shows a municipal drain heavily polluted with mixed discarded waste items such as plastics, wrappers, and containers.",
+        "decision": "APPROVED_FOR_BACKEND_VERIFICATION"
+      },
+      "error": null
+    },
+    {
+      "file": "tests\\sample_images\\genuine\\Gemini_Generated_Image_69f97df99db1c9f4.png",
+      "expected": "GENUINE_WASTE",
+      "predicted": "GENUINE_WASTE",
+      "is_correct": true,
+      "processing_time_sec": 4.787,
+      "result": {
+        "classification": "GENUINE_WASTE",
+        "confidence": 0.98,
+        "waste_type": "WET_WASTE",
+        "visual_evidence": "A large heap of discarded organic vegetable and food waste, including leafy greens, cauliflower leaves, onions, tomatoes, and potatoes, dumped directly onto a muddy marketplace ground next to wooden handcarts.",
+        "quality_status": "CLEAR",
+        "reason": "The image clearly shows a large quantity of discarded organic waste on the ground, representing wet waste from a market area.",
+        "decision": "APPROVED_FOR_BACKEND_VERIFICATION"
+      },
+      "error": null
+    },
+    {
+      "file": "tests\\sample_images\\genuine\\Gemini_Generated_Image_a324628f3006b0ce (1).png",
+      "expected": "GENUINE_WASTE",
+      "predicted": "GENUINE_WASTE",
+      "is_correct": true,
+      "processing_time_sec": 4.572,
+      "result": {
+        "classification": "GENUINE_WASTE",
+        "confidence": 0.98,
+        "waste_type": "PLASTIC_WASTE",
+        "visual_evidence": "Multiple discarded plastic shopping bags, plastic food containers, takeout boxes, plastic bottles, and wrappers scattered across a concrete sidewalk/street.",
+        "quality_status": "CLEAR",
+        "reason": "The image clearly shows a significant amount of discarded plastic litter scattered on the ground.",
+        "decision": "APPROVED_FOR_BACKEND_VERIFICATION"
+      },
+      "error": null
+    },
+    {
+      "file": "tests\\sample_images\\genuine\\Gemini_Generated_Image_a324628f3006b0ce (2).png",
+      "expected": "GENUINE_WASTE",
+      "predicted": "GENUINE_WASTE",
+      "is_correct": true,
+      "processing_time_sec": 2.707,
+      "result": {
+        "classification": "GENUINE_WASTE",
+        "confidence": 0.98,
+        "waste_type": "WET_WASTE",
+        "visual_evidence": "A pile of discarded food waste consisting of vegetable peels, fruit scraps, lettuce leaves, banana peels, and melon rinds dumped on the street next to a concrete curb.",
+        "quality_status": "CLEAR",
+        "reason": "The image clearly shows organic food waste illegally dumped on a roadside, matching the WET_WASTE criteria.",
+        "decision": "APPROVED_FOR_BACKEND_VERIFICATION"
+      },
+      "error": null
+    },
+    {
+      "file": "tests\\sample_images\\not_waste\\Gemini_Generated_Image_0f7e97d3b6e2c6ca (1).png",
+      "expected": "NOT_WASTE",
+      "predicted": "NOT_WASTE",
+      "is_correct": true,
+      "processing_time_sec": 2.831,
+      "result": {
+        "classification": "NOT_WASTE",
+        "confidence": 1.0,
+        "waste_type": null,
+        "visual_evidence": "A clean residential street lined with parked cars, apartment buildings, trees, and utility poles. No discarded waste or litter is visible on the road or sidewalk.",
+        "quality_status": "CLEAR",
+        "reason": "The image depicts a clean street scene with vehicles and buildings, containing no evidence of waste or litter.",
+        "decision": "REJECTED"
+      },
+      "error": null
+    },
+    {
+      "file": "tests\\sample_images\\not_waste\\Gemini_Generated_Image_0f7e97d3b6e2c6ca (10).png",
+      "expected": "NOT_WASTE",
+      "predicted": "NOT_WASTE",
+      "is_correct": true,
+      "processing_time_sec": 4.873,
+      "result": {
+        "classification": "NOT_WASTE",
+        "confidence": 0.98,
+        "waste_type": null,
+        "visual_evidence": "A residential street with parked motorcycles, a sidewalk, apartment buildings, and pedestrians walking in the distance under clear daylight.",
+        "quality_status": "CLEAR",
+        "reason": "The image shows a clean residential street and buildings without any visible discarded waste, litter, or garbage heaps.",
+        "decision": "REJECTED"
+      },
+      "error": null
+    },
+    {
+      "file": "tests\\sample_images\\not_waste\\Gemini_Generated_Image_0f7e97d3b6e2c6ca (11).png",
+      "expected": "NOT_WASTE",
+      "predicted": "NOT_WASTE",
+      "is_correct": true,
+      "processing_time_sec": 21.074,
+      "result": {
+        "classification": "NOT_WASTE",
+        "confidence": 0.98,
+        "waste_type": null,
+        "visual_evidence": "A paved sidewalk, concrete curb, asphalt road surface, and a concrete drain cover with slotted grates. No visible discarded waste, litter, or garbage is present.",
+        "quality_status": "CLEAR",
+        "reason": "The image shows a clean street infrastructure element (drain cover and pavement) without any genuine waste.",
+        "decision": "REJECTED"
+      },
+      "error": null
+    },
+    {
+      "file": "tests\\sample_images\\not_waste\\Gemini_Generated_Image_0f7e97d3b6e2c6ca (12).png",
+      "expected": "NOT_WASTE",
+      "predicted": "NOT_WASTE",
+      "is_correct": true,
+      "processing_time_sec": 4.198,
+      "result": {
+        "classification": "NOT_WASTE",
+        "confidence": 0.95,
+        "waste_type": null,
+        "visual_evidence": "Two clearly labeled public waste bins (blue for dry waste, green for wet waste) placed neatly on a sidewalk next to a street with parked vehicles and buildings in the background. No discarded litter or overflowing garbage is visible.",
+        "quality_status": "CLEAR",
+        "reason": "The image shows clean public infrastructure (bins on a sidewalk) with no visible discarded waste or litter present.",
+        "decision": "REJECTED"
+      },
+      "error": null
+    },
+    {
+      "file": "tests\\sample_images\\not_waste\\Gemini_Generated_Image_0f7e97d3b6e2c6ca (3).png",
+      "expected": "NOT_WASTE",
+      "predicted": "NOT_WASTE",
+      "is_correct": true,
+      "processing_time_sec": 2.696,
+      "result": {
+        "classification": "NOT_WASTE",
+        "confidence": 0.99,
+        "waste_type": null,
+        "visual_evidence": "A clean residential street with parked cars, buildings, trees, and power lines under daylight. No discarded waste or litter is visible.",
+        "quality_status": "CLEAR",
+        "reason": "The image shows a clean street with no visible discarded waste or litter present.",
+        "decision": "REJECTED"
+      },
+      "error": null
+    },
+    {
+      "file": "tests\\sample_images\\not_waste\\Gemini_Generated_Image_0f7e97d3b6e2c6ca (5).png",
+      "expected": "NOT_WASTE",
+      "predicted": "NOT_WASTE",
+      "is_correct": true,
+      "processing_time_sec": 12.608,
+      "result": {
+        "classification": "NOT_WASTE",
+        "confidence": 0.98,
+        "waste_type": null,
+        "visual_evidence": "A clear street scene showing pedestrians walking on a tiled sidewalk alongside shops and a road with moving vehicles and trees.",
+        "quality_status": "CLEAR",
+        "reason": "The image depicts a normal public street and sidewalk scene with pedestrians and shops, and no visible discarded waste is present.",
+        "decision": "REJECTED"
+      },
+      "error": null
+    },
+    {
+      "file": "tests\\sample_images\\not_waste\\Gemini_Generated_Image_0f7e97d3b6e2c6ca (6).png",
+      "expected": "NOT_WASTE",
+      "predicted": "NOT_WASTE",
+      "is_correct": true,
+      "processing_time_sec": 2.724,
+      "result": {
+        "classification": "NOT_WASTE",
+        "confidence": 1.0,
+        "waste_type": null,
+        "visual_evidence": "A vendor standing by a wooden street cart laden with fresh fruits (bananas, oranges, pomegranates) and marigold flower garlands, parked on a clean city street.",
+        "quality_status": "CLEAR",
+        "reason": "The image shows a normal street vendor engaged in commerce with clean, fresh produce and merchandise in active use, with no discarded waste present.",
+        "decision": "REJECTED"
+      },
+      "error": null
+    },
+    {
+      "file": "tests\\sample_images\\not_waste\\Gemini_Generated_Image_0f7e97d3b6e2c6ca (7).png",
+      "expected": "NOT_WASTE",
+      "predicted": "NOT_WASTE",
+      "is_correct": true,
+      "processing_time_sec": 2.763,
+      "result": {
+        "classification": "NOT_WASTE",
+        "confidence": 0.98,
+        "waste_type": null,
+        "visual_evidence": "A clean asphalt road with a landscaped median containing flowering plants, trees, and buildings lining the street in the background.",
+        "quality_status": "CLEAR",
+        "reason": "The image shows a clean street scene and well-maintained road median without any visible discarded waste or litter.",
+        "decision": "REJECTED"
+      },
+      "error": null
+    },
+    {
+      "file": "tests\\sample_images\\not_waste\\Gemini_Generated_Image_0f7e97d3b6e2c6ca (8).png",
+      "expected": "NOT_WASTE",
+      "predicted": "NOT_WASTE",
+      "is_correct": true,
+      "processing_time_sec": 2.156,
+      "result": {
+        "classification": "NOT_WASTE",
+        "confidence": 0.99,
+        "waste_type": null,
+        "visual_evidence": "Street view showing three small commercial storefronts including a grocery store with a seated person, a medical shop, and a mobile stationery shop, along with a clean concrete pavement and parked scooters.",
+        "quality_status": "CLEAR",
+        "reason": "The image displays normal commercial storefronts and a clean sidewalk without any visible discarded waste or litter.",
+        "decision": "REJECTED"
+      },
+      "error": null
+    },
+    {
+      "file": "tests\\sample_images\\not_waste\\Gemini_Generated_Image_0f7e97d3b6e2c6ca (9).png",
+      "expected": "NOT_WASTE",
+      "predicted": "NOT_WASTE",
+      "is_correct": true,
+      "processing_time_sec": 4.27,
+      "result": {
+        "classification": "NOT_WASTE",
+        "confidence": 0.98,
+        "waste_type": null,
+        "visual_evidence": "A clean residential street lined with houses, trees, parked motorcycles, and painted curbs without any visible discarded waste.",
+        "quality_status": "CLEAR",
+        "reason": "The image shows a clean public street environment with no evidence of litter or dumped waste.",
+        "decision": "REJECTED"
+      },
+      "error": null
+    },
+    {
+      "file": "tests\\sample_images\\not_waste\\Gemini_Generated_Image_0f7e97d3b6e2c6ca.png",
+      "expected": "NOT_WASTE",
+      "predicted": "NOT_WASTE",
+      "is_correct": true,
+      "processing_time_sec": 4.191,
+      "result": {
+        "classification": "NOT_WASTE",
+        "confidence": 0.99,
+        "waste_type": null,
+        "visual_evidence": "A row of parked scooters and motorcycles along a clean street next to commercial storefronts and pedestrians.",
+        "quality_status": "CLEAR",
+        "reason": "The image shows a normal urban street scene with parked vehicles and pedestrians, with no visible discarded waste.",
+        "decision": "REJECTED"
+      },
+      "error": null
+    },
+    {
+      "file": "tests\\sample_images\\not_waste\\Gemini_Generated_Image_36d3881cf984f3a6 (1).png",
+      "expected": "NOT_WASTE",
+      "predicted": "NOT_WASTE",
+      "is_correct": true,
+      "processing_time_sec": 2.849,
+      "result": {
+        "classification": "NOT_WASTE",
+        "confidence": 0.99,
+        "waste_type": null,
+        "visual_evidence": "A selfie of a young man smiling in a park with trees, pathway, and benches in the background.",
+        "quality_status": "CLEAR",
+        "reason": "The image is a portrait/selfie and does not contain any visible discarded waste.",
+        "decision": "REJECTED"
+      },
+      "error": null
+    },
+    {
+      "file": "tests\\sample_images\\not_waste\\Gemini_Generated_Image_36d3881cf984f3a6 (2).png",
+      "expected": "NOT_WASTE",
+      "predicted": "NOT_WASTE",
+      "is_correct": true,
+      "processing_time_sec": 3.405,
+      "result": {
+        "classification": "NOT_WASTE",
+        "confidence": 1.0,
+        "waste_type": null,
+        "visual_evidence": "A wooden desk inside a room showing a laptop displaying code, a spiral notebook with a pen, a mug of coffee, books, and a phone stand in normal indoor use.",
+        "quality_status": "CLEAR",
+        "reason": "The image shows a clean indoor workspace with normal household and office items in use, containing no discarded waste or litter.",
+        "decision": "REJECTED"
+      },
+      "error": null
+    },
+    {
+      "file": "tests\\sample_images\\not_waste\\Gemini_Generated_Image_36d3881cf984f3a6 (3).png",
+      "expected": "NOT_WASTE",
+      "predicted": "NOT_WASTE",
+      "is_correct": true,
+      "processing_time_sec": 2.576,
+      "result": {
+        "classification": "NOT_WASTE",
+        "confidence": 1.0,
+        "waste_type": null,
+        "visual_evidence": "An open spiral-bound notebook containing handwritten notes on Economics, placed on a wooden desk alongside a blue pen.",
+        "quality_status": "CLEAR",
+        "reason": "The image shows a document/notebook in normal use, which does not contain any discarded waste or litter.",
+        "decision": "REJECTED"
+      },
+      "error": null
+    },
+    {
+      "file": "tests\\sample_images\\not_waste\\Gemini_Generated_Image_36d3881cf984f3a6 (4).png",
+      "expected": "NOT_WASTE",
+      "predicted": "NOT_WASTE",
+      "is_correct": true,
+      "processing_time_sec": 2.99,
+      "result": {
+        "classification": "NOT_WASTE",
+        "confidence": 0.99,
+        "waste_type": null,
+        "visual_evidence": "A brown stray dog sitting on tiled front steps of a residential house, with potted plants and slippers nearby on a clean paved area.",
+        "quality_status": "CLEAR",
+        "reason": "The image shows an animal (a dog) in a residential outdoor setting with no visible discarded waste or litter present.",
+        "decision": "REJECTED"
+      },
+      "error": null
+    },
+    {
+      "file": "tests\\sample_images\\not_waste\\Gemini_Generated_Image_36d3881cf984f3a6 (5).png",
+      "expected": "NOT_WASTE",
+      "predicted": "NOT_WASTE",
+      "is_correct": true,
+      "processing_time_sec": 2.819,
+      "result": {
+        "classification": "NOT_WASTE",
+        "confidence": 0.99,
+        "waste_type": null,
+        "visual_evidence": "A clean, well-lit living room interior with a sofa, armchair, coffee table, and decorative items. No discarded waste or litter is present.",
+        "quality_status": "CLEAR",
+        "reason": "The image shows a clean residential living room in normal use with no visible waste, trash, or debris.",
+        "decision": "REJECTED"
+      },
+      "error": null
+    },
+    {
+      "file": "tests\\sample_images\\not_waste\\Gemini_Generated_Image_36d3881cf984f3a6 (6).png",
+      "expected": "NOT_WASTE",
+      "predicted": "NOT_WASTE",
+      "is_correct": true,
+      "processing_time_sec": 2.873,
+      "result": {
+        "classification": "NOT_WASTE",
+        "confidence": 1.0,
+        "waste_type": null,
+        "visual_evidence": "A kitchen countertop with a plastic basket containing fresh vegetables including tomatoes, red onions, green chillies, coriander leaves, and bananas.",
+        "quality_status": "CLEAR",
+        "reason": "The image shows fresh, clean groceries and food items in normal use, not discarded waste.",
+        "decision": "REJECTED"
+      },
+      "error": null
+    },
+    {
+      "file": "tests\\sample_images\\not_waste\\Gemini_Generated_Image_36d3881cf984f3a6 (7).png",
+      "expected": "NOT_WASTE",
+      "predicted": "NOT_WASTE",
+      "is_correct": true,
+      "processing_time_sec": 3.074,
+      "result": {
+        "classification": "NOT_WASTE",
+        "confidence": 0.99,
+        "waste_type": null,
+        "visual_evidence": "The image shows the handlebars, instrument cluster, and fuel tank of a parked black motorcycle on a paved street.",
+        "quality_status": "CLEAR",
+        "reason": "The image clearly depicts a standard vehicle in normal use with no visible discarded waste or litter.",
+        "decision": "REJECTED"
+      },
+      "error": null
+    },
+    {
+      "file": "tests\\sample_images\\not_waste\\Gemini_Generated_Image_36d3881cf984f3a6.png",
+      "expected": "NOT_WASTE",
+      "predicted": "NOT_WASTE",
+      "is_correct": true,
+      "processing_time_sec": 12.736,
+      "result": {
+        "classification": "NOT_WASTE",
+        "confidence": 1.0,
+        "waste_type": null,
+        "visual_evidence": "A clean wooden dining table with a steel thali plate containing prepared food items including rice, roti, dal, vegetable curry, sliced onion, and lemon, along with a water glass and pitcher.",
+        "quality_status": "CLEAR",
+        "reason": "The image depicts a prepared meal served on a clean plate for consumption, which falls under food photographs without evidence of discarded waste.",
+        "decision": "REJECTED"
+      },
+      "error": null
+    },
+    {
+      "file": "tests\\sample_images\\not_waste\\Gemini_Generated_Image_e72e6d664de79396 (1).png",
+      "expected": "NOT_WASTE",
+      "predicted": "NOT_WASTE",
+      "is_correct": true,
+      "processing_time_sec": 9.778,
+      "result": {
+        "classification": "NOT_WASTE",
+        "confidence": 0.98,
+        "waste_type": null,
+        "visual_evidence": "A clean paved sidewalk next to a road with a parked scooter, an auto-rickshaw, street trees, and buildings without any visible discarded waste.",
+        "quality_status": "CLEAR",
+        "reason": "The image clearly shows a clean public street and sidewalk with no litter or dumped waste present.",
+        "decision": "REJECTED"
+      },
+      "error": null
+    },
+    {
+      "file": "tests\\sample_images\\not_waste\\Gemini_Generated_Image_e72e6d664de79396 (2).png",
+      "expected": "NOT_WASTE",
+      "predicted": "NOT_WASTE",
+      "is_correct": true,
+      "processing_time_sec": 2.88,
+      "result": {
+        "classification": "NOT_WASTE",
+        "confidence": 1.0,
+        "waste_type": null,
+        "visual_evidence": "A clean urban street scene featuring a paved road, sidewalk, parked and moving vehicles like auto-rickshaws and motorcycles, buildings, and trees with no visible discarded waste or litter.",
+        "quality_status": "CLEAR",
+        "reason": "The image clearly shows a clean street environment without any genuine visible discarded waste.",
+        "decision": "REJECTED"
+      },
+      "error": null
+    },
+    {
+      "file": "tests\\sample_images\\not_waste\\Gemini_Generated_Image_e72e6d664de79396 (3).png",
+      "expected": "NOT_WASTE",
+      "predicted": "NOT_WASTE",
+      "is_correct": true,
+      "processing_time_sec": 3.311,
+      "result": {
+        "classification": "NOT_WASTE",
+        "confidence": 0.99,
+        "waste_type": null,
+        "visual_evidence": "A security guard cabin at the entrance of an apartment complex with paved driveway, parked scooters and cars, potted plants, and residential buildings in the background.",
+        "quality_status": "CLEAR",
+        "reason": "The image shows a clean residential complex entrance and street with no visible discarded waste or litter present.",
+        "decision": "REJECTED"
+      },
+      "error": null
+    },
+    {
+      "file": "tests\\sample_images\\not_waste\\Gemini_Generated_Image_e72e6d664de79396 (4).png",
+      "expected": "NOT_WASTE",
+      "predicted": "NOT_WASTE",
+      "is_correct": true,
+      "processing_time_sec": 5.235,
+      "result": {
+        "classification": "NOT_WASTE",
+        "confidence": 0.98,
+        "waste_type": null,
+        "visual_evidence": "A clean paved walkway through a well-maintained park with green lawns, trees, benches, and distant pedestrians.",
+        "quality_status": "CLEAR",
+        "reason": "The image shows a clean public park environment with no visible discarded waste or litter.",
+        "decision": "REJECTED"
+      },
+      "error": null
+    },
+    {
+      "file": "tests\\sample_images\\not_waste\\Gemini_Generated_Image_e72e6d664de79396 (5).png",
+      "expected": "NOT_WASTE",
+      "predicted": "NOT_WASTE",
+      "is_correct": true,
+      "processing_time_sec": 4.684,
+      "result": {
+        "classification": "NOT_WASTE",
+        "confidence": 0.98,
+        "waste_type": null,
+        "visual_evidence": "A clean outdoor courtyard of a college building with students walking and sitting on circular stone benches around trees, with two clean dustbins visible near the center.",
+        "quality_status": "CLEAR",
+        "reason": "The image shows a clean public courtyard with students and buildings, containing no visible discarded waste or litter.",
+        "decision": "REJECTED"
+      },
+      "error": null
+    },
+    {
+      "file": "tests\\sample_images\\not_waste\\Gemini_Generated_Image_e72e6d664de79396 (6).png",
+      "expected": "NOT_WASTE",
+      "predicted": "NOT_WASTE",
+      "is_correct": true,
+      "processing_time_sec": 8.217,
+      "result": {
+        "classification": "NOT_WASTE",
+        "confidence": 0.98,
+        "waste_type": null,
+        "visual_evidence": "A clear street scene showing buildings, shops, parked scooters, pedestrians, and vehicles on a paved road without any visible discarded waste.",
+        "quality_status": "CLEAR",
+        "reason": "The image depicts a clean public street scene with no evidence of littered, dumped, or discarded waste.",
+        "decision": "REJECTED"
+      },
+      "error": null
+    },
+    {
+      "file": "tests\\sample_images\\not_waste\\Gemini_Generated_Image_e72e6d664de79396 (7).png",
+      "expected": "NOT_WASTE",
+      "predicted": "NOT_WASTE",
+      "is_correct": true,
+      "processing_time_sec": 3.521,
+      "result": {
+        "classification": "NOT_WASTE",
+        "confidence": 0.95,
+        "waste_type": null,
+        "visual_evidence": "A bus station platform with people sitting and standing, a red and white passenger bus parked, and dustbins present. No discarded litter or waste is visible on the ground or surrounding area.",
+        "quality_status": "CLEAR",
+        "reason": "The image shows a clean public transport station area with passengers and vehicles, lacking any visible discarded waste.",
+        "decision": "REJECTED"
+      },
+      "error": null
+    },
+    {
+      "file": "tests\\sample_images\\not_waste\\Gemini_Generated_Image_e72e6d664de79396 (8).png",
+      "expected": "NOT_WASTE",
+      "predicted": "NOT_WASTE",
+      "is_correct": true,
+      "processing_time_sec": 3.571,
+      "result": {
+        "classification": "NOT_WASTE",
+        "confidence": 0.98,
+        "waste_type": null,
+        "visual_evidence": "An outdoor parking area of an apartment building with several parked motorcycles and cars on a paved surface.",
+        "quality_status": "CLEAR",
+        "reason": "The image shows a clean residential parking area with vehicles in normal use and no visible discarded waste.",
+        "decision": "REJECTED"
+      },
+      "error": null
+    },
+    {
+      "file": "tests\\sample_images\\not_waste\\Gemini_Generated_Image_e72e6d664de79396 (9).png",
+      "expected": "NOT_WASTE",
+      "predicted": "NOT_WASTE",
+      "is_correct": true,
+      "processing_time_sec": 2.395,
+      "result": {
+        "classification": "NOT_WASTE",
+        "confidence": 0.99,
+        "waste_type": null,
+        "visual_evidence": "A clean paved road bordered by a dirt shoulder, trees with painted white trunks, a boundary wall, and distant vegetation under daylight.",
+        "quality_status": "CLEAR",
+        "reason": "The image shows a clean road and roadside environment without any visible discarded waste, litter, or garbage.",
+        "decision": "REJECTED"
+      },
+      "error": null
+    },
+    {
+      "file": "tests\\sample_images\\not_waste\\Gemini_Generated_Image_e72e6d664de79396.png",
+      "expected": "NOT_WASTE",
+      "predicted": "NOT_WASTE",
+      "is_correct": true,
+      "processing_time_sec": 7.242,
+      "result": {
+        "classification": "NOT_WASTE",
+        "confidence": 0.98,
+        "waste_type": null,
+        "visual_evidence": "A clean residential street with parked scooters, houses, and trees.",
+        "quality_status": "CLEAR",
+        "reason": "The image shows a clean street environment without any visible discarded waste or litter.",
+        "decision": "REJECTED"
+      },
+      "error": null
+    },
+    {
+      "file": "tests\\sample_images\\unclear\\Gemini_Generated_Image_f1cdcf41bdf0558d (1).png",
+      "expected": "UNCERTAIN",
+      "predicted": "UNCERTAIN",
+      "is_correct": true,
+      "processing_time_sec": 0.212,
+      "result": {
+        "classification": "UNCERTAIN",
+        "confidence": 0.0,
+        "waste_type": null,
+        "visual_evidence": "Waste could not be verified due to image quality or file issues.",
+        "quality_status": "BLURRY",
+        "reason": "Image is too blurry. Please capture a sharper photo.",
+        "decision": "RESUBMISSION_REQUIRED"
+      },
+      "error": null
+    },
+    {
+      "file": "tests\\sample_images\\unclear\\Gemini_Generated_Image_f1cdcf41bdf0558d (2).png",
+      "expected": "UNCERTAIN",
+      "predicted": "UNCERTAIN",
+      "is_correct": true,
+      "processing_time_sec": 0.198,
+      "result": {
+        "classification": "UNCERTAIN",
+        "confidence": 0.0,
+        "waste_type": null,
+        "visual_evidence": "Waste could not be verified due to image quality or file issues.",
+        "quality_status": "TOO_DARK",
+        "reason": "Image is too dark to clearly inspect for waste.",
+        "decision": "RESUBMISSION_REQUIRED"
+      },
+      "error": null
+    },
+    {
+      "file": "tests\\sample_images\\unclear\\Gemini_Generated_Image_f1cdcf41bdf0558d (3).png",
+      "expected": "UNCERTAIN",
+      "predicted": "UNCERTAIN",
+      "is_correct": true,
+      "processing_time_sec": 0.185,
+      "result": {
+        "classification": "UNCERTAIN",
+        "confidence": 0.0,
+        "waste_type": null,
+        "visual_evidence": "Waste could not be verified due to image quality or file issues.",
+        "quality_status": "TOO_DARK",
+        "reason": "Image is too dark to clearly inspect for waste.",
+        "decision": "RESUBMISSION_REQUIRED"
+      },
+      "error": null
+    },
+    {
+      "file": "tests\\sample_images\\unclear\\Gemini_Generated_Image_f1cdcf41bdf0558d (4).png",
+      "expected": "UNCERTAIN",
+      "predicted": "UNCERTAIN",
+      "is_correct": true,
+      "processing_time_sec": 3.51,
+      "result": {
+        "classification": "UNCERTAIN",
+        "confidence": 0.4,
+        "waste_type": null,
+        "visual_evidence": "Rain-slicked street scene shot through a wet window or surface, showing indistinct debris and running water on the road.",
+        "quality_status": "BLURRY",
+        "reason": "The image is heavily distorted by rain and condensation on the camera lens/glass, making it impossible to clearly verify the exact nature of the debris on the ground.",
+        "decision": "RESUBMISSION_REQUIRED"
+      },
+      "error": null
+    },
+    {
+      "file": "tests\\sample_images\\unclear\\Gemini_Generated_Image_f1cdcf41bdf0558d (5).png",
+      "expected": "UNCERTAIN",
+      "predicted": "UNCERTAIN",
+      "is_correct": true,
+      "processing_time_sec": 5.547,
+      "result": {
+        "classification": "UNCERTAIN",
+        "confidence": 0.95,
+        "waste_type": null,
+        "visual_evidence": "The image is heavily obscured by a large, out-of-focus hand or finger covering the entire foreground, blocking any clear view of the ground or potential waste.",
+        "quality_status": "BLURRY",
+        "reason": "The image is severely obstructed and out of focus, making it impossible to verify the presence of genuine waste.",
+        "decision": "RESUBMISSION_REQUIRED"
+      },
+      "error": null
+    },
+    {
+      "file": "tests\\sample_images\\unclear\\Gemini_Generated_Image_f1cdcf41bdf0558d (6).png",
+      "expected": "UNCERTAIN",
+      "predicted": "GENUINE_WASTE",
+      "is_correct": false,
+      "processing_time_sec": 9.179,
+      "result": {
+        "classification": "GENUINE_WASTE",
+        "confidence": 0.85,
+        "waste_type": "PLASTIC_WASTE",
+        "visual_evidence": "A black plastic bag or discarded plastic wrapping material is lying on the ground next to the curb near the rear wheel of a yellow and black auto-rickshaw.",
+        "quality_status": "CLEAR",
+        "reason": "Clear visual evidence of discarded plastic waste on the roadside next to the vehicle.",
+        "decision": "APPROVED_FOR_BACKEND_VERIFICATION"
+      },
+      "error": null
+    },
+    {
+      "file": "tests\\sample_images\\unclear\\Gemini_Generated_Image_f1cdcf41bdf0558d (7).png",
+      "expected": "UNCERTAIN",
+      "predicted": "UNCERTAIN",
+      "is_correct": true,
+      "processing_time_sec": 2.82,
+      "result": {
+        "classification": "UNCERTAIN",
+        "confidence": 0.4,
+        "waste_type": null,
+        "visual_evidence": "Extremely blurry and low-resolution image showing an indistinct pile of debris or rubble on the ground.",
+        "quality_status": "BLURRY",
+        "reason": "The image is too blurry and lacking in detail to definitively verify the exact nature of the waste materials present.",
+        "decision": "RESUBMISSION_REQUIRED"
+      },
+      "error": null
+    },
+    {
+      "file": "tests\\sample_images\\unclear\\Gemini_Generated_Image_f1cdcf41bdf0558d.png",
+      "expected": "UNCERTAIN",
+      "predicted": "UNCERTAIN",
+      "is_correct": true,
+      "processing_time_sec": 11.233,
+      "result": {
+        "classification": "UNCERTAIN",
+        "confidence": 0.3,
+        "waste_type": null,
+        "visual_evidence": "Street scene featuring a road, a painted median curb, plants, and vehicles, exhibiting severe motion blur.",
+        "quality_status": "BLURRY",
+        "reason": "The image is heavily blurred due to motion, making it impossible to clearly identify or verify any discarded waste.",
+        "decision": "RESUBMISSION_REQUIRED"
+      },
+      "error": null
+    }
+  ]
+}
